@@ -1,0 +1,23 @@
+Reslice Code (Teije)
+
+- In fiji, split both channels and save them as separate tif files in 1 folder. 
+
+- also, save both matlab files into 1 other folder
+
+- in the matlab main window go to 'home' (upper left) and then find the button 'set path' and click it 
+
+- In 'seth path' find and select the folder in which you saved both code files
+
+- click 'add to path' and save
+
+- close set path window
+
+- In the matlab main window, make sure you are in the folder where you save the 2 tif files (of both channels)
+
+- Open code file 'Run_this_for_projections.m'
+
+- in the code provide the right parameters such as number of time frames, number of z slices, z spacing (in um), pixel size (in um), etc, and specify the filenames of both files. Importantly, the filenames should be in between quotation marks'
+
+- Then run the Run_this_for_projections.m code.
+
+(- Matlab code is almost never easily exchanged between different computer, so you will most likely get all kinds of error messages that we then fix on monday)
